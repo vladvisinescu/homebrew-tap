@@ -1,6 +1,6 @@
 cask "fox-pip-tray" do
-  version "1.0.0"
-  sha256 "aaa409ed11e22d3aac502e0a960abd7beacacb6ae33a548b0167787c40853c7a"
+  version "1.0.1"
+  sha256 "42fa57aab03ecabc1a1337c96aaf9750bb68d21d0da0d1d80722d9f2c9acabaf"
 
   url "https://github.com/vladvisinescu/fox-pip-tray/releases/download/v#{version}/Fox-PiP-Tray-#{version}-arm64.dmg"
   name "Fox PiP Tray"
